@@ -132,6 +132,8 @@ We collaborate selectively on:
 
 📧 Contact details available upon request.
 
+Mail us at reachout@aitrade.ing
+
 ---
 
 **AITRADE-ING — Engineering markets with precision.**
